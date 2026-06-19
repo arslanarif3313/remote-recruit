@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #11142d;
+  --color-navy-muted: rgba(17, 20, 45, 0.64);
+  --color-blue-dark: #1e3e85;
+  --color-blue: #52b4da;
+  --color-badge: #c2eeff;
+  --color-border-soft: #f6f4ff;
+  --color-detail: #ecf2ff;
+  --color-muted: #6d6e7a;
+  --color-muted-light: #767784;
+  --color-label: #808191;
+  --color-feature: #323445;
+  --color-nav-text: #f5f7fe;
+  --color-nav-btn: rgba(77, 168, 204, 0.9);
+  --color-dashboard-bg: #f5f7fe;
+  --color-dashboard-border: #eef1f8;
+  --color-shortlist: #22c55e;
+  --color-reject: #ef4444;
+
+  --font-sans: "Poppins", system-ui, sans-serif;
+
+  --shadow-card: 14px 41px 100px rgba(49, 89, 211, 0.12);
+  --shadow-card-sm: 14px 10px 30px rgba(49, 89, 211, 0.12);
+  --shadow-pricing: -15px 50px 150px rgba(49, 89, 211, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-white font-sans text-navy antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-gradient-brand {
+    background-image: linear-gradient(175deg, #52b4da 5.63%, #1e3e85 106.18%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gradient-skill {
+    background-image: linear-gradient(180deg, #336da6 0%, #1f3f85 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-gradient-brand {
+    background-image: linear-gradient(133deg, #52b4da 5.63%, #1e3e85 106.18%);
+  }
+
+  .bg-gradient-btn {
+    background-image: linear-gradient(169deg, #52b4da 106.35%, #1e3e85 95.25%);
+  }
+
+  .bg-gradient-cta {
+    background-image: linear-gradient(155deg, rgba(87, 153, 235, 0.1) 5.63%, rgba(159, 116, 251, 0.1) 106.18%);
+  }
+
+  .bg-gradient-cta-fill {
+    background-image: linear-gradient(155deg, #5799eb 5.63%, #9f74fb 106.18%);
+  }
+
+  .bg-ball-brand {
+    background: linear-gradient(132.56deg, #52b4da 5.63%, #1e3e85 106.18%);
+  }
+
+  .bg-ball-paypal {
+    background: linear-gradient(135deg, rgba(235, 237, 255, 0.48) 0%, rgba(173, 184, 255, 0.48) 100%);
+  }
+
+  .bg-ball-avatar {
+    background: linear-gradient(132.56deg, #ffed43 5.63%, #f29939 106.18%);
+  }
+}
