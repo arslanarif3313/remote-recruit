@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 1440 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="680" fill="url(#ctaBase)" />
+  <mask id="ctaMask" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="680">
+    <rect width="1440" height="680" fill="white" />
+  </mask>
+  <g mask="url(#ctaMask)">
+    <circle cx="180" cy="520" r="262" fill="white" opacity="0.04" />
+    <circle cx="260" cy="180" r="262" fill="white" opacity="0.05" />
+    <circle cx="1188" cy="340" r="190" fill="white" opacity="0.3" />
+    <circle cx="980" cy="120" r="140" fill="white" opacity="0.08" />
+  </g>
+  <defs>
+    <linearGradient id="ctaBase" x1="0" y1="0" x2="1440" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECF2FF" />
+      <stop offset="0.45" stop-color="#F6F4FF" />
+      <stop offset="1" stop-color="#E4EBFF" />
+    </linearGradient>
+  </defs>
+</svg>
